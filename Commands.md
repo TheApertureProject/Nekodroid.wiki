@@ -3,7 +3,9 @@ _**Commands**_
 *Moderation*
 
 `ban <user> <reason>` Ban some user from your server
+
 `kick <user>` Kick some user out of your server
+
 `clear <amount>` Delete a specific amount of messages (no limit, be careful !)
 
 *Utilities*
