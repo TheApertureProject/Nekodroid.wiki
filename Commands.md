@@ -12,6 +12,10 @@ _**Commands**_
 
 `pp <user>` Get some user's profile picture
 
+`qr <text>` Request a QR code for a specified text (URL adress, mostly)
+
+`translate <translation>` Get some text translated in english
+
 *Fun*
 
 `roll <number of faces>` Simulates a dice rolling with the specified number of faces.
