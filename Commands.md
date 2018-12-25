@@ -1,4 +1,5 @@
-_**Commands**_
+**Commands**
+*Note : do not include the `<>` in the command.*
 
 *Moderation*
 
